@@ -1,0 +1,106 @@
+2025-10-27 19:24:17,242 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-27 19:24:17,242 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-27 19:24:17,243 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 19:24:18,259 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 19:24:18,260 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 19:24:29,073 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:24:29] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:24:30,962 - __main__ - ERROR - Gemini API Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-27 19:24:30,968 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:24:30] "[35m[1mPOST /api/text-to-text HTTP/1.1[0m" 500 -
+2025-10-27 19:26:26,087 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:26:26] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:26:28,054 - __main__ - ERROR - Gemini API Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-27 19:26:28,054 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:26:28] "[35m[1mPOST /api/text-to-text HTTP/1.1[0m" 500 -
+2025-10-27 19:26:33,646 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:26:33] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:26:34,410 - __main__ - ERROR - Gemini API Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-27 19:26:34,411 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:26:34] "[35m[1mPOST /api/text-to-text HTTP/1.1[0m" 500 -
+2025-10-27 19:26:41,309 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:26:41] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:26:42,250 - __main__ - ERROR - Gemini API Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-27 19:26:42,250 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:26:42] "[35m[1mPOST /api/text-to-text HTTP/1.1[0m" 500 -
+2025-10-27 19:27:39,492 - werkzeug - INFO -  * Detected change in 'd:\\coding\\project\\web\\app.py', reloading
+2025-10-27 19:27:41,631 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 19:32:53,111 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-27 19:32:53,111 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-27 19:32:53,112 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 19:32:54,021 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 19:32:54,021 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 19:33:10,464 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:33:10] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:33:11,539 - __main__ - ERROR - Gemini API Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-27 19:33:11,540 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:33:11] "[35m[1mPOST /api/text-to-text HTTP/1.1[0m" 500 -
+2025-10-27 19:33:44,340 - werkzeug - INFO -  * Detected change in 'd:\\coding\\project\\web\\app.py', reloading
+2025-10-27 19:33:46,516 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 19:33:48,091 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 19:33:48,091 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 19:33:58,808 - werkzeug - INFO -  * Detected change in 'd:\\coding\\project\\web\\app.py', reloading
+2025-10-27 19:33:58,977 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 19:34:00,512 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 19:34:00,519 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 19:34:13,018 - werkzeug - INFO -  * Detected change in 'd:\\coding\\project\\web\\app.py', reloading
+2025-10-27 19:34:13,160 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 19:34:14,122 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 19:34:14,122 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 19:34:40,833 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:34:40] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:34:54,766 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:34:54] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:35:07,911 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:35:07] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:35:45,049 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:35:45] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:35:53,569 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:35:53] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:36:09,349 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:36:09] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:55:38,983 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-27 19:55:38,983 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-27 19:55:38,984 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 19:55:39,864 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 19:55:39,864 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 19:55:50,162 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:55:50] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:55:54,036 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:55:54] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:56:03,933 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:56:03] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:56:12,394 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 19:56:12] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 19:58:18,003 - werkzeug - INFO -  * Detected change in 'd:\\coding\\project\\web\\app.py', reloading
+2025-10-27 19:58:20,137 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 19:58:21,134 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 19:58:21,134 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 19:58:28,411 - werkzeug - INFO -  * Detected change in 'd:\\coding\\project\\web\\app.py', reloading
+2025-10-27 19:58:28,530 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 19:58:29,466 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 19:58:29,466 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 19:58:32,612 - werkzeug - INFO -  * Detected change in 'd:\\coding\\project\\web\\app.py', reloading
+2025-10-27 19:58:32,737 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 19:58:33,682 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 19:58:33,682 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 19:58:37,877 - werkzeug - INFO -  * Detected change in 'd:\\coding\\project\\web\\app.py', reloading
+2025-10-27 19:58:38,039 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 19:58:39,021 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 19:58:39,021 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 20:01:16,674 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:01:16] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:01:19,673 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:01:19] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:01:34,959 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:01:34] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:01:47,966 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:01:47] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:03:31,393 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:03:31] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:03:35,442 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:03:35] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:05:58,391 - werkzeug - INFO -  * Detected change in 'd:\\coding\\project\\web\\app.py', reloading
+2025-10-27 20:06:00,556 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 20:07:53,189 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-27 20:07:53,190 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-27 20:07:53,190 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 20:07:54,109 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 20:07:54,110 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 20:08:13,759 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:08:13] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:08:30,111 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:08:30] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:10:30,810 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:10:30] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:10:36,669 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:10:36] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:12:13,257 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:12:13] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:13:15,927 - __main__ - ERROR - Gemini API Error: 504 The request timed out. Please try again.
+2025-10-27 20:13:15,927 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:13:15] "[35m[1mPOST /api/text-to-text HTTP/1.1[0m" 500 -
+2025-10-27 20:30:38,539 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-27 20:30:38,540 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-27 20:30:38,541 - werkzeug - INFO -  * Restarting with stat
+2025-10-27 20:30:39,500 - werkzeug - WARNING -  * Debugger is active!
+2025-10-27 20:30:39,502 - werkzeug - INFO -  * Debugger PIN: 830-748-572
+2025-10-27 20:30:50,084 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:30:50] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:31:09,328 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:31:09] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:32:37,720 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:32:37] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:33:04,453 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:33:04] "POST /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:37:32,846 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:37:32] "OPTIONS /api/text-to-text HTTP/1.1" 200 -
+2025-10-27 20:38:07,805 - werkzeug - INFO - 127.0.0.1 - - [27/Oct/2025 20:38:07] "POST /api/text-to-text HTTP/1.1" 200 -

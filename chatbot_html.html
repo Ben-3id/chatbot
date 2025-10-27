@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatBot AI</title>
+    <link rel="stylesheet" href="chatbot_css.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Markdown and Syntax Highlighting -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+</head>
+<body class="light-theme">
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <i data-lucide="message-circle"></i>
+            </div>
+            <h1 class="title">ChatBot AI</h1>
+        </div>
+        
+        <nav class="nav">
+            <button class="nav-btn active" data-view="chat">
+                <i data-lucide="message-circle"></i>
+                <span>Chat</span>
+            </button>
+            <button class="nav-btn" data-view="subjects">
+                <i data-lucide="book-open"></i>
+                <span>Subjects</span>
+            </button>
+            <button class="nav-btn" data-view="settings">
+                <i data-lucide="settings"></i>
+                <span>Settings</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Chat View -->
+    <div id="chat-view" class="view active">
+        <!-- Chat Header -->
+        <div class="chat-header">
+            <div class="chat-header-left">
+                <div class="avatar">
+                    <i data-lucide="message-circle"></i>
+                </div>
+                <div>
+                    <h2 class="chat-title">AI Assistant</h2>
+                    <p class="chat-status">Online • Ready to help</p>
+                </div>
+            </div>
+            <div class="chat-actions">
+                <button class="icon-btn">
+                    <i data-lucide="trash-2"></i>
+                </button>
+                <button class="icon-btn">
+                    <i data-lucide="more-vertical"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Messages Area -->
+        <div class="messages-container">
+            <div class="messages" id="messages"></div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    id="message-input" 
+                    placeholder="Type your message..."
+                    class="message-input"
+                >
+                <button class="icon-btn" id="image-btn" title="Select image">
+                    <i data-lucide="image"></i>
+                </button>
+                <button class="icon-btn" id="voice-btn" title="Record voice">
+                    <i data-lucide="mic"></i>
+                </button>
+                <button class="send-btn" id="send-btn">
+                    <i data-lucide="send"></i>
+                </button>
+            </div>
+            <!-- Voice Recording Indicator -->
+            <div id="voice-indicator" class="voice-indicator" style="display: none;">
+                <div class="voice-wave"></div>
+                <span class="voice-time">0:00</span>
+                <button class="icon-btn" id="stop-voice-btn">
+                    <i data-lucide="square"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Preview Area -->
+        <div id="preview-area" class="preview-area" style="display: none;">
+            <div class="preview-content">
+                <img id="image-preview" class="image-preview">
+                <button class="icon-btn remove-preview" id="remove-preview-btn">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subjects View -->
+    <div id="subjects-view" class="view">
+        <div class="subjects-container">
+            <h2 class="subjects-title">Choose Your Subject</h2>
+            <p class="subjects-description">
+                Create and organize your chat subjects. Each subject will have its own dedicated chat space for focused conversations.
+            </p>
+            
+            <button class="btn-primary" id="add-subject-btn">
+                <i data-lucide="plus"></i>
+                Add New Subject
+            </button>
+
+            <div id="subjects-list" class="subjects-list">
+                <div class="empty-state">
+                    <div class="empty-icon">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <h3 class="empty-title">No subjects yet</h3>
+                    <p class="empty-text">Create your first subject to organize your conversations</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Settings View -->
+    <div id="settings-view" class="view">
+        <div class="settings-container">
+            <!-- Theme Settings Card -->
+            <div class="settings-card">
+                <div class="card-header">
+                    <div class="card-icon theme-icon">
+                        <i data-lucide="sun" id="theme-icon"></i>
+                    </div>
+                    <h2 class="card-title">Theme Settings</h2>
+                </div>
+                <p class="card-description">Customize the appearance of your chat interface</p>
+
+                <div class="theme-toggle-container">
+                    <div class="theme-info">
+                        <i data-lucide="sun" id="theme-toggle-icon"></i>
+                        <div>
+                            <h3 class="theme-label">Dark Theme</h3>
+                            <p class="theme-status" id="theme-status">Disabled - Switch to dark mode</p>
+                        </div>
+                    </div>
+                    <button class="toggle-switch" id="theme-toggle">
+                        <span class="toggle-slider"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- API Settings Card -->
+                        <!-- Bot Personality Settings -->
+            <div class="settings-card">
+                <div class="card-header">
+                    <div class="card-icon api-icon">
+                        <i data-lucide="bot"></i>
+                    </div>
+                    <h2 class="card-title">Bot Personality</h2>
+                </div>
+                <p class="card-description">Configure your AI assistant's personality and behavior</p>
+
+                <div class="settings-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Bot Name</label>
+                            <input type="text" id="bot-name" placeholder="Enter bot name">
+                        </div>
+                        <div class="form-group">
+                            <label>Personality</label>
+                            <input type="text" id="bot-personality" placeholder="e.g., friendly and helpful">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Greeting Message</label>
+                            <input type="text" id="bot-greeting" placeholder="Enter greeting message">
+                        </div>
+                        <div class="form-group">
+                            <label>Temperature</label>
+                            <input type="number" id="bot-temperature" value="0.7" step="0.1" min="0" max="2">
+                            <small>Higher values make responses more creative</small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Context/Personality Description</label>
+                        <textarea id="bot-context" rows="4" placeholder="Describe how the bot should behave..."></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Response Style</label>
+                            <select id="bot-tone">
+                                <option value="professional">Professional</option>
+                                <option value="casual">Casual</option>
+                                <option value="friendly">Friendly</option>
+                                <option value="formal">Formal</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Safety Settings</label>
+                            <select id="safety">
+                                <option value="default">Default</option>
+                                <option value="high">High</option>
+                                <option value="low">Low</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- API Settings Card -->
+            <div class="settings-card">
+                <div class="card-header">
+                    <div class="card-icon api-icon">
+                        <i data-lucide="key"></i>
+                    </div>
+                    <h2 class="card-title">API Settings</h2>
+                </div>
+                <p class="card-description">Configure your API settings</p>
+
+                <div class="settings-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Google API Key</label>
+                            <input type="password" id="api-key" placeholder="Enter your Google API key">
+                            <small>Your Gemini API key will be stored locally</small>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Model</label>
+                            <select id="model" disabled>
+                                <option>Gemini 2.5 Flash</option>
+                            </select>
+                        </div>
+                    </div>                    <div class="form-group">
+                        <label>System Prompt</label>
+                        <textarea id="system-prompt" rows="6">You are a helpful AI assistant.</textarea>
+                        <small><span id="char-count">31</span>/500 characters</small>
+                    </div>
+
+                    <div class="form-actions">
+                        <button class="btn-secondary" id="reset-btn">
+                            <i data-lucide="rotate-ccw"></i>
+                            Reset to Default
+                        </button>
+                        <button class="btn-primary" id="save-btn">
+                            <i data-lucide="save"></i>
+                            Save Settings
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Talk with Us Button -->
+    <button class="talk-btn">
+        <i data-lucide="message-circle"></i>
+        <span>Talk with Us</span>
+    </button>
+
+    <script src="chatbot_js.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+    <script>hljs.highlightAll();</script>
+</body>
+</html>

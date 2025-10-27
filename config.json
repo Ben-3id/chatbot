@@ -1,0 +1,49 @@
+{
+    "bot": {
+        "context": "",
+        "greeting": "",
+        "name": "AI Assistant",
+        "personality": "friendly and helpful",
+        "response_style": {
+            "format": "markdown",
+            "max_length": 10000,
+            "tone": "professional"
+        },
+        "safety_settings": {
+            "default": {
+                "dangerous_content": "block",
+                "harassment": "block",
+                "hate_speech": "block",
+                "sexually_explicit": "block"
+            },
+            "high": {
+                "dangerous_content": "block",
+                "harassment": "block",
+                "hate_speech": "block",
+                "sexually_explicit": "block"
+            },
+            "low": {
+                "dangerous_content": "warn",
+                "harassment": "warn",
+                "hate_speech": "warn",
+                "sexually_explicit": "block"
+            }
+        },
+        "temperature": 0.7
+    },
+    "ui": {
+        "chat": {
+            "message_alignment": {
+                "bot": "left",
+                "user": "right"
+            },
+            "show_timestamps": true,
+            "show_typing_indicator": true
+        },
+        "theme": {
+            "accent_color": "#2563eb",
+            "bot_avatar": "message-circle",
+            "default": "light"
+        }
+    }
+}
